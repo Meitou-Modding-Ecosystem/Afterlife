@@ -1,0 +1,10 @@
+{
+  "id": "afterlife",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "gameVersion": ">=0.28.0",
+  "assemblies": [
+    "Afterlife.dll"
+  ],
+  "entry": "Afterlife.AfterlifeMod"
+}

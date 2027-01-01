@@ -1,10 +1,14 @@
-[h1]Example Mod[/h1]
+[h1]Afterlife[/h1]
 
-What the mod does, in a sentence or two. Replace this text before the first release (docs/steam-workshop.md, This mod's page).
+Give your dead a proper burial. An undertaker brings the bodies of your outpost to a sarcophagus, prepares them, keeps what they wore and carried, and leaves a grave marker you can raise a tombstone from.
 
 [h2]Features[/h2]
 [list]
-[*]One line for each thing a player gets.
+[*]Sarcophagus: give a worker the Undertaker job there and they bring every body in the outpost to it.
+[*]Preparing a body takes 20 minutes for an unskilled undertaker and 1 minute for a master of Labouring.
+[*]Gear is kept, not burned: weapons, headgear, body armour, shirts, leg wear, footwear, belts and backpacks go to their own lockers, the rest to grave goods chests and the sarcophagus, all within 20 metres.
+[*]Each burial leaves a grave marker with the person's name. Build a headstone, grave slab or memorial stone from it.
+[*]Works with Storage's hauling network and keeps the buried in Repopulate The Wasteland's family tree.
 [/list]
 
 [h2]Install[/h2]
